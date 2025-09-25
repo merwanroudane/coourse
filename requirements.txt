@@ -1,12 +1,5 @@
 
 streamlit
 pandas
-numpy
 plotly
-seaborn
-matplotlib
-scikit-learn
-scipy
-statsmodels
-openpyxl
-xlsxwriter
+Pillow
